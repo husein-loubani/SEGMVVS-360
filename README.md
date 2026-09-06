@@ -9,10 +9,33 @@ This repository implements the system described in the paper:
 
 ## 📚 Table of Contents
 
+- [Paper](#paper)
 - [Features](#features)
 - [Installation](#installation)
 - [Usage](#usage)
 - [Repository Structure](#repository-structure)
+
+---
+
+## 📄 Paper
+
+**Semantic Equirectangular Visual Tracking in Lightweight 3D Building Reconstructions**
+
+Hussein Loubani, Nathan Crombez, Jocelyn Buisson, Yassine Ruichek
+
+IEEE International Conference on Robotics and Automation (ICRA), Vienna, Austria, June 2026.
+
+[Accepted manuscript (PDF)](docs/SEGMVVS360_ICRA2026.pdf)
+
+```bibtex
+@inproceedings{loubani2026semantic,
+  title     = {Semantic Equirectangular Visual Tracking in Lightweight 3{D} Building Reconstructions},
+  author    = {Loubani, Hussein and Crombez, Nathan and Buisson, Jocelyn and Ruichek, Yassine},
+  booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},
+  address   = {Vienna, Austria},
+  year      = {2026}
+}
+```
 
 ---
 
