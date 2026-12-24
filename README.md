@@ -3,11 +3,11 @@
 A visual tracking system designed to align real-world **360° equirectangular images** with **synthetic views** rendered from **lightweight 3D building models**. It enables robust camera pose estimation and robot velocity control by combining **semantic segmentation**, **Gaussian Mixture** representations, and a **Virtual Visual Servoing** framework, with support for **frequency-domain acceleration** and **seamless equirectangular handling**.
 
 This repository implements the system described in the paper:  
-📄 _"Semantic Equirectangular Visual Tracking in Lightweight 3D Building Reconstructions"_ (ICRA 2026)
+_"Semantic Equirectangular Visual Tracking in Lightweight 3D Building Reconstructions"_ (ICRA 2026)
 
 ---
 
-## 📚 Table of Contents
+## Table of Contents
 
 - [Paper](#paper)
 - [Features](#features)
@@ -17,7 +17,7 @@ This repository implements the system described in the paper:
 
 ---
 
-## 📄 Paper
+## Paper
 
 **Semantic Equirectangular Visual Tracking in Lightweight 3D Building Reconstructions**
 
@@ -39,7 +39,7 @@ IEEE International Conference on Robotics and Automation (ICRA), Vienna, Austria
 
 ---
 
-## ✨ Features
+## Features
 
 - 360° panoramic image-based localization using equirectangular projections
 - Synthetic-to-real semantic alignment via Gaussian Mixture matching
@@ -51,12 +51,13 @@ IEEE International Conference on Robotics and Automation (ICRA), Vienna, Austria
 
 ---
 
-## 🛠️ Installation
+## Installation
 
 ### 1. Clone and build the workspace
 
 ```bash
-git clone https://github.com/husein-loubani/SEGMVVS-360.git ~/catkin_ws/src
+mkdir -p ~/catkin_ws/src
+git clone https://github.com/husein-loubani/SEGMVVS-360.git ~/catkin_ws/src/SEGMVVS-360
 cd ~/catkin_ws
 catkin_make
 source devel/setup.bash
@@ -66,7 +67,9 @@ source devel/setup.bash
 ```bash
 rosdep install --from-paths src --ignore-src -r -y
 ```
-- System requirements (install separately if not handled by rosdep):
+
+Install these separately if rosdep doesn't handle them:
+
 - ROS (Noetic or Melodic)
 - OpenCV
 - ViSP (Visual Servoing Platform)
@@ -75,7 +78,7 @@ rosdep install --from-paths src --ignore-src -r -y
   
 ---
 
-## 🚀 Usage
+## Usage
 
 ### 1. Launch your 360° camera and robot controller
 Ensure:
@@ -96,10 +99,9 @@ roslaunch gaussian_mixture gaussian_mixture.launch
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
-```bash
-
+```
 SEGMVVS-360/
 ├── SEGMVVS360/
 │   ├── launch/
@@ -111,9 +113,9 @@ SEGMVVS-360/
 │   ├── srv/
 │   │   └── building_segmentation.srv
 │   ├── CMakeLists.txt
-│   ├── package.xml
-│   └── README.md
-│
+│   └── package.xml
+├── docs/
+│   └── SEGMVVS360_ICRA2026.pdf
 └── gaussian_mixture/
     ├── launch/
     │   └── gaussian_mixture.launch
@@ -125,11 +127,4 @@ SEGMVVS-360/
     │   └── ComputePhotometricEllipticalGaussianMixture.srv
     ├── CMakeLists.txt
     └── package.xml
-
 ```
-
-
-
-
-
-
